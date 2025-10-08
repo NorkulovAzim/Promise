@@ -1,30 +1,31 @@
-// const p = new Promise((resolve, reject) => {
-//   setTimeout(() => {
-//     resolve(10);
-//   }, 1000);
-// });
+const p = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    resolve(10);
+  }, 1000);
+});
 
-// p.then((result) => {
-//   console.log("10:", result);
-//   let sum1 = result + 5;
-//   console.log("15:", sum1);
-//   let multi = sum1 * 2;
-//   console.log("Ko'paytmasi: ", multi);
-// });
+p.then((result) => {
+  console.log("10:", result);
+  let sum1 = result + 5;
+  console.log("15:", sum1);
+  let multi = sum1 * 2;
+  console.log("Ko'paytmasi: ", multi);
+  console.log("Yakuniy natija", multi);
+});
 
-const p1 = new Promise((resolve, reject) => {
+const p1 = new Promise((resolve) => {
   setTimeout(() => {
     resolve("1-tugadi");
   }, 1000);
 });
 
-const p2 = new Promise((resolve, reject) => {
+const p2 = new Promise((resolve) => {
   setTimeout(() => {
     resolve("2-tugadi");
   }, 2000);
 });
 
-const p3 = new Promise((resolve, reject) => {
+const p3 = new Promise((resolve) => {
   setTimeout(() => {
     resolve("3-tugadi");
   }, 3000);
